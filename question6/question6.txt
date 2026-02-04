@@ -1,0 +1,4 @@
+Command: chmod +x metrics.sh Explanation: I granted execute permissions to the script file so it could be run as a standalone program. Observation: The command executed silently, indicating that the file system successfully updated the script's attributes.
+
+
+Command: ./metrics.sh Explanation: I ran the script to analyze the text inside input.txt using pipes and text-processing tools. Observation: I observed that the script correctly parsed the text, identifying "continuous" as the longest word and calculating a precise average word length of 4.65 across 18 unique words.

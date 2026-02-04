@@ -1,0 +1,3 @@
+Command: chmod +x patterns.sh Explanation: I used this command to grant executable permissions to the script file so the system could run it. Observation: The command executed without output, confirming that the file permissions were successfully updated in the Linux environment.
+
+Command: ./patterns.sh Explanation: I executed the script to process the input text and filter words into the three target files using grep and regular expressions. Observation: I observed the confirmation message "Pattern matching complete," indicating that the logic for identifying vowel-only, consonant-only, and mixed words was applied to the source file.

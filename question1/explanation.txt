@@ -1,0 +1,18 @@
+Command:
+bash analyze.sh system_report.txt
+Explanation:
+I executed the script with a file as the argument. The script correctly displayed the number of lines, words, and characters in the file.
+
+
+
+Command:
+bash analyze.sh :/mnt/d/shell_script/question1
+Explanation:
+I ran the script with an invalid path. The script correctly detected that the path does not exist and displayed an error message.
+
+
+
+Command:
+bash analyze.sh /mnt/d/shell_script/question1
+Explanation:
+I executed the script with a directory as the argument. The script correctly displayed the total number of files and the number of .txt files in the directory.

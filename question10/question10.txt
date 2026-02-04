@@ -1,0 +1,13 @@
+Command: gcc signal_demo.c -o signal_demo
+
+Explanation: I compiled the C source code into an executable binary named signal_demo.
+
+Observation: The compiler finished without errors, creating the necessary file for the next step.
+
+
+
+Command: ./signal_demo
+
+Explanation: I executed the correctly named binary to begin the signal handling demonstration.
+
+Observation: I observed the parent process intercepting two different signals (SIGTERM and SIGINT) from its children, allowing it to print custom messages and shut down cleanly rather than crashing.

@@ -1,0 +1,5 @@
+Command: bash question3.sh Explanation: I executed the shell script using the Bash interpreter to process the student data stored in marks.txt. Observation: The script correctly identified Alice and David as passing all subjects, while Bob, Charlie, and Eve were flagged for failing exactly one subject, resulting in an accurate summary count of 2 and 3 respectively.
+
+
+
+Logic Verification: Explanation: The script parsed the comma-separated values and applied the conditional logic of $mark < 33 to determine failure. Observation: I observed that Frank (from our previous data sample) did not appear in either list because he failed more than one subject, confirming the "exactly ONE" logic is working as intended.

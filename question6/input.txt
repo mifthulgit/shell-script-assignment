@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog. 
+Shell scripting is powerful and fun. 
+Learning is a continuous journey.

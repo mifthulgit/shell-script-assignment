@@ -1,0 +1,8 @@
+Command: chmod +x emailcleaner.sh Explanation: I updated the file permissions to make the script executable by the current user. Observation: The command completed silently, indicating that the permissions were successfully updated without any syntax errors.
+
+
+Command: ./emailcleaner.sh Explanation: I ran the script to process emails.txt, extract the valid/invalid addresses, and remove duplicates. Observation: The script printed "Cleaning complete," confirming that the logic for filtering and sorting was executed across the input file.
+
+
+
+Command: cat valid.txt Explanation: I displayed the contents of the generated valid.txt file to verify the final filtered list. Observation: I observed a clean, alphabetized list of unique email addresses that strictly follow the <letters_and_digits>@<letters>.com format.

@@ -1,0 +1,11 @@
+Command:
+chmod +x question2.sh
+Explanation:
+I changed the file permissions to make the script executable. This allows the script to be run from the command line.
+
+
+
+Command:
+bash question2.sh system.log
+Explanation:
+I executed the script using the log file as input. The script correctly counted total log entries, INFO, WARNING, and ERROR messages, displayed the most recent ERROR message, and generated a summary report file with the current date.

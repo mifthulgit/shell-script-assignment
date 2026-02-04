@@ -1,0 +1,3 @@
+Command: gcc zombie_prevention.c -o zombie_prevention Explanation: I used the GNU Compiler Collection (GCC) to compile the C source code into a machine-executable binary file. Observation: The command completed without any error messages or warnings, indicating that the syntax and header inclusions in the code were correct.
+
+Command: ./zombie_prevention Explanation: I ran the compiled program to observe the creation and cleanup of three asynchronous child processes. Observation: I observed that while the children finished at different times, the parent successfully "reaped" each one by catching their exit signals, which prevented any processes from remaining in a zombie (defunct) state.

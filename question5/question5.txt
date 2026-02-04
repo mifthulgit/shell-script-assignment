@@ -1,0 +1,4 @@
+Command: chmod +x sync.sh Explanation: I modified the file permissions of the script to make it an executable program. Observation: The terminal accepted the command without any output, meaning the permissions were successfully changed.
+
+
+Command: ./sync.sh Explanation: I executed the synchronization script to compare the contents and file lists of dirA and dirB. Observation: I observed that the script correctly identified unique files in each folder and accurately distinguished between common.txt (identical content) and diff.txt (different content).

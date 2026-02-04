@@ -1,0 +1,9 @@
+Log Summary Report - 2026-02-04
+-----------------------------
+Total log entries: 5
+INFO messages: 2
+WARNING messages: 1
+ERROR messages: 2
+
+Most recent ERROR message:
+2025-01-12 10:17:10 ERROR Network timeout
